@@ -1,0 +1,46 @@
+spawnpoint:
+  world: "world"
+  x: -11.867
+  y: -62.0
+  z: 80.33
+
+overlay:
+  enabled: true
+  host: "localhost"
+  port: 5959
+
+# mabel-tracker protection. The tracker client is fail-closed:
+# players can join only after this server is approved on the dashboard.
+tracker-url: "https://mabeltracker.up.railway.app"
+server-name: "ModernHouse Building Server"
+
+items:
+  slot1:
+    structure-file: "modernhouse1.nbt"
+    material: "LODESTONE"
+    target:
+      world: "world"
+      x: -9.326
+      y: -63.0
+      z: 21.844
+    launch:
+      x: 4.106
+      y: -48.84884
+      z: 81.399
+    hotbar-slot: 0
+    max-distance: 8
+    blocks-per-tick: 16
+    air-clears-per-tick: 256
+    flight-ticks: 11
+    max-active-animations: 180
+    consume-item: false
+    permission: "modernbuild.use"
+    display-name: "<aqua>Modern House Slot 1</aqua>"
+    lore:
+      - "<gray>Hold this block to start building automatically.</gray>"
+      - "<dark_gray>Source: modernhouse1.nbt</dark_gray>"
+      - "<dark_gray>Build target is fixed and uses flying block animation.</dark_gray>"
+    offset:
+      x: 0
+      y: -1
+      z: 0

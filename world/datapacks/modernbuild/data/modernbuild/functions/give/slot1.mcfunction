@@ -1,0 +1,2 @@
+item replace entity @s hotbar.0 with minecraft:lodestone{modernbuild_slot:1,display:{Name:'{"text":"Modern House Slot 1","color":"aqua","italic":false}',Lore:['{"text":"Place this block on the ground to build.","color":"gray","italic":false}','{"text":"Uses template: modernhouse1","color":"dark_gray","italic":false}','{"text":"Build size: 29 x 25 x 45","color":"dark_gray","italic":false}']}} 1
+tellraw @s [{"text":"[Modern Build] ","color":"aqua"},{"text":"Slot 1 builder placed in hotbar slot 1.","color":"gray"}]
